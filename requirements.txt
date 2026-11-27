@@ -1,0 +1,13 @@
+streamlit
+flask
+requests
+pandas
+numpy
+scikit-learn
+torch
+transformers
+accelerate
+datasets
+
+#py -3.10 api.py
+#py -3.10 -m streamlit run app.py

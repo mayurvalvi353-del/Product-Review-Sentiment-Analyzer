@@ -1,0 +1,25 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Large training dataset
+reviews_50000.csv
+
+# Training outputs and checkpoints
+training_output/
+
+# Large transformer model files
+model/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

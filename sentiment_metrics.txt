@@ -1,0 +1,11 @@
+Sentiment Model Evaluation
+========================================
+eval_loss: 0.4551490247249603
+eval_accuracy: 0.8584428715874621
+eval_precision: 0.659087720433137
+eval_recall: 0.5889392618424877
+eval_f1: 0.592609483953771
+eval_runtime: 55.6075
+eval_samples_per_second: 17.785
+eval_steps_per_second: 2.23
+epoch: 2.0
